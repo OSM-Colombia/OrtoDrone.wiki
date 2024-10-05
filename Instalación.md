@@ -20,6 +20,7 @@ Primero, tienes que instalar los programas necesarios para que funcione:
 sudo su -
 apt install -y git docker-compose pip
 apt install -y python3
+ln -s /usr/bin/python3 /usr/bin/python
 ```
 
 Una vez instalados los programas necesarios, puedes ejecutar OpenDroneMap:
