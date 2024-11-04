@@ -1,3 +1,3 @@
-Esta es la documentación que vamos creando para que puedas contribuir en el proyecto.
+Esta es la documentación que se ha creado alrededor del proyecto para que puedas contribuir más fácilmente.
 
-Revisa el panel de la derecha para acceder a secciones de la documentación.
+Revisa el panel de la derecha para acceder a las diferentes secciones de la documentación.
