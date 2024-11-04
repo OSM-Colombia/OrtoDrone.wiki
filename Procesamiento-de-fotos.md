@@ -60,4 +60,4 @@ ToDo
 
 El procesamiento de fotos puede tardar mucho tiempo, normalmente son 3 horas.
 
-Si después de procesarlas sale algún error, puede que tengas que hacer cambios, los cuales describimos en la sección [Errores](Errores de procesamiento).
+Si después de procesarlas sale algún error, puede que tengas que hacer cambios, los cuales describimos en la sección [Errores de procesamiento](Errores de procesamiento).
