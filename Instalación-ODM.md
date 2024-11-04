@@ -2,7 +2,7 @@
 
 El software que necesitas instalar es [OpenDroneMap - WebODM](https://github.com/OpenDroneMap/WebODM/). Los pasos de instalación en esa página suponen que tienes un Linux en tu computador. Si no tienes Linux en tu computador, aquí te explicamos cómo tenerlo en una máquina virtual dentro de Windows.
 
-La instalación implica el uso de Docker, y ese mecanismo de contenerización realiza la gestión de todo el programa.
+La instalación implica el uso de Docker, un mecanismo de contenerización, que realiza la gestión de todo el programa ODM.
 
 Cuando la instalación esté terminada, puedes acceder a ODM por medio del navegador de Internet, y te conectas localmente a la interfaz OpenDroneMap.
 
