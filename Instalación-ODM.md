@@ -33,7 +33,7 @@ cd WebODM
 
 Si lo anterior funciona bien, podrás cargar un navegador de Integer y digitar: [http://localhost:8000](http://localhost:8000). Esto te cargará una interfaz como la siguiente:
 
-![ToDo Imagen de inicio de ODM]()
+![imagen](https://github.com/user-attachments/assets/6f44291a-1a26-4848-b813-fe1b03ebbac7)
 
 
 ## Windows con Linux virtualizado
